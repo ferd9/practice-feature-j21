@@ -1,4 +1,4 @@
 package org.example.recordpattern;
 
-public interface Figura {
+public sealed interface Figura permits Rectangulo, Cuadrado, Triangulo {
 }
