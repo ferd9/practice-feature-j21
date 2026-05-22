@@ -9,16 +9,17 @@ import org.example.recordpattern.Triangulo;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-
+        Cuadrado cuadrado = new Cuadrado(26);
+        System.out.println(calcularAreaInferido(cuadrado));
     }
 
     public static double calcularArea(Figura f){
-        if(f instanceof Rectangulo(double ancho, double alto)){
-           return ancho * alto;
-        }else if(f instanceof Cuadrado(double lado)){
-            return lado * lado;
-        }else if(f instanceof Triangulo(double base, double altura)){
-            return base * altura / 2;
+        if(f instanceof Rectangulo r){
+           return r.ancho() * r.alto();
+        }else if(f instanceof Cuadrado c){
+            return c.lado() * c.lado();
+        }else if(f instanceof Triangulo t){
+            return t.base() * t.altura() / 2;
         }else{
             throw new IllegalArgumentException("Figura no valida");
         }
